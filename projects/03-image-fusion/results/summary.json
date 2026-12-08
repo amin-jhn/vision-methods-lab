@@ -1,0 +1,25 @@
+{
+  "pair_count": 8,
+  "wavelet": "db2",
+  "level": 1,
+  "methods": {
+    "baseline_haar_signed": {
+      "ssim_source_1": 0.6352709552040792,
+      "ssim_source_2": 0.7042635772366304,
+      "mutual_information_sum_bits": 2.78205336614948,
+      "gradient_mean": 7.164328694343567
+    },
+    "multiscale_signed": {
+      "ssim_source_1": 0.6411916398147742,
+      "ssim_source_2": 0.7124680725119877,
+      "mutual_information_sum_bits": 2.8862399257505658,
+      "gradient_mean": 7.0515676736831665
+    },
+    "multiscale_magnitude": {
+      "ssim_source_1": 0.6417516660955875,
+      "ssim_source_2": 0.7223139867002296,
+      "mutual_information_sum_bits": 2.8971346941913154,
+      "gradient_mean": 8.07821536064148
+    }
+  }
+}
