@@ -1,0 +1,27 @@
+{
+  "pyramid_detail_offset": 100,
+  "pyramid_residual_offset": 100,
+  "pyramid_encoding_metadata_available": false,
+  "frequency_cutoff": 55,
+  "pyramid_baseline": {
+    "mean": 95.12176378630281,
+    "black_pixel_fraction": 0.00155957637380876,
+    "white_pixel_fraction": 0.01233752867413755
+  },
+  "pyramid_revised": {
+    "mean": 95.12176378630281,
+    "black_pixel_fraction": 0.00155957637380876,
+    "white_pixel_fraction": 0.01233752867413755
+  },
+  "part2_baseline": {
+    "mean": 100.3528334855093,
+    "black_pixel_fraction": 3.707840692624641e-06,
+    "white_pixel_fraction": 4.6348008657808015e-07
+  },
+  "part2_revised": {
+    "mean": 99.4331471688319,
+    "black_pixel_fraction": 0.005295723469241144,
+    "white_pixel_fraction": 0.005133041958852238
+  },
+  "ground_truth_available": false
+}

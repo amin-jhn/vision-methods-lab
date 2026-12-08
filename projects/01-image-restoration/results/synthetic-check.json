@@ -1,0 +1,11 @@
+{
+  "seed": 42,
+  "salt_pepper_density": 0.35,
+  "image_shape": [
+    384,
+    384
+  ],
+  "noisy_psnr_db": 9.890130720055703,
+  "original_psnr_db": 24.22824232889345,
+  "adaptive_psnr_db": 29.770744828557547
+}
