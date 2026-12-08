@@ -1,0 +1,1061 @@
+{
+  "Agricultural": {
+    "size": [
+      256,
+      256
+    ],
+    "seed": 42,
+    "unique_images": 15,
+    "duplicates_removed": [
+      {
+        "file": "0169b9ac-07b9-4be1-8b85-da94481f05a4___NREC_B.Spot 9169.jpg",
+        "duplicate_of": "0169b9ac-07b9-4be1-8b85-da94481f05a4___NREC_B.Spot 9169 (1).jpg"
+      }
+    ],
+    "splits": {
+      "test": [
+        "04210e47-ad95-4648-8f1e-dc183581157c___UF.GRC_BS_Lab Leaf 0320.jpg",
+        "0443d006-9d75-4d46-9312-941f21e3791d___Crnl_L.Mold 9139.jpg",
+        "09c0d78a-c9ca-4dc4-aa10-e25530890b20___GH_HL Leaf 424.1.jpg"
+      ],
+      "validation": [
+        "0172b2ff-6f6f-43e1-9a63-ea4bb2bce450___GHLB_PS Leaf 17 Day 9.jpg",
+        "0031da2a-8edd-468f-a8b1-106657717a32___RS_HL 0105.jpg"
+      ],
+      "train": [
+        "0e5b669e-8534-45ab-a3c0-63134e685069___Crnl_L.Mold 7144.jpg",
+        "1fa78650-4f81-4c8f-9190-91f1057d1158___Crnl_L.Mold 9083.jpg",
+        "0e57b44f-bb06-43ec-8688-5a7985b461e7___JR_B.Spot 8970.jpg",
+        "037c55c7-6e33-4b8d-af05-4d555f4e658e___GHLB_PS Leaf 42.1 Day 18.jpg",
+        "0169b9ac-07b9-4be1-8b85-da94481f05a4___NREC_B.Spot 9169 (1).jpg",
+        "0267d4ca-522e-4ca0-b1a2-ce925e5b54a2___RS_Early.B 7020.jpg",
+        "119554ae-c777-46da-abb7-591404fdc65f___PSU_CG 2393.jpg",
+        "015f38c2-b5c3-47da-8130-87c810f2516c___YLCV_GCREC 2372.jpg",
+        "1ae826e2-5148-47bd-a44c-711ec9cc9c75___RS_HL 1954.jpg",
+        "04e38351-80bc-4260-8a4d-187f7817c3e5___RS_Erly.B 7439.jpg"
+      ]
+    },
+    "validation_psnr": {
+      "original_mean": 21.787401730976015,
+      "original_median": 23.38289897506558,
+      "original_gaussian": 22.356349415466546,
+      "original_bilateral": 23.342812746292623,
+      "original_hybrid": 22.74304096881164,
+      "nlm_h12": 18.69980091754171,
+      "nlm_h18": 19.771004984458116,
+      "nlm_h24": 21.99588583752965,
+      "nlm_h30": 23.284671216330977,
+      "nlm_h36": 22.989754895868714,
+      "bilateral_c30": 21.023457780581392,
+      "bilateral_c45": 22.559923458900776,
+      "bilateral_c60": 23.22064000112732,
+      "bilateral_c90": 23.212085209212646,
+      "gaussian_k3": 22.11228788356621,
+      "gaussian_k5": 22.356349415466546,
+      "gaussian_k7": 22.353394194609
+    },
+    "selected_method": "original_median",
+    "nlm_validation_selected": "nlm_h30",
+    "test_summary": {
+      "noisy": {
+        "psnr_db": 16.462436816642484,
+        "ssim": 0.18961052842860024,
+        "seconds": 1.5661741296450298e-06
+      },
+      "original_mean": {
+        "psnr_db": 24.097231987905868,
+        "ssim": 0.36760220433141483,
+        "seconds": 0.00014079983035723367
+      },
+      "original_median": {
+        "psnr_db": 24.995913760623086,
+        "ssim": 0.3917113542243022,
+        "seconds": 0.0003055666262904803
+      },
+      "original_gaussian": {
+        "psnr_db": 25.306920137650092,
+        "ssim": 0.445980356213016,
+        "seconds": 0.0001261665796240171
+      },
+      "original_bilateral": {
+        "psnr_db": 25.389165943880034,
+        "ssim": 0.4580005864198775,
+        "seconds": 0.0016825667892893155
+      },
+      "original_hybrid": {
+        "psnr_db": 25.737646154198,
+        "ssim": 0.4482141484453437,
+        "seconds": 0.0023378999903798103
+      },
+      "nlm_h12": {
+        "psnr_db": 16.462842170174728,
+        "ssim": 0.189642453574785,
+        "seconds": 0.13627583316216865
+      },
+      "nlm_h18": {
+        "psnr_db": 16.805664646785303,
+        "ssim": 0.20318038689939977,
+        "seconds": 0.13253223399321237
+      },
+      "nlm_h24": {
+        "psnr_db": 22.21728907435086,
+        "ssim": 0.37738254937097326,
+        "seconds": 0.12739443313330412
+      },
+      "nlm_h30": {
+        "psnr_db": 26.570936154883185,
+        "ssim": 0.5157902454594726,
+        "seconds": 0.12777649983763695
+      },
+      "nlm_h36": {
+        "psnr_db": 26.700599217300326,
+        "ssim": 0.528638610018323,
+        "seconds": 0.13208693328003088
+      },
+      "bilateral_c30": {
+        "psnr_db": 19.430491622009317,
+        "ssim": 0.26473156056482794,
+        "seconds": 0.0011303663874665897
+      },
+      "bilateral_c45": {
+        "psnr_db": 21.914564758875116,
+        "ssim": 0.33939805565263065,
+        "seconds": 0.0011232662945985794
+      },
+      "bilateral_c60": {
+        "psnr_db": 23.83104910291077,
+        "ssim": 0.4031841555832952,
+        "seconds": 0.0008965668578942617
+      },
+      "bilateral_c90": {
+        "psnr_db": 25.64689842585282,
+        "ssim": 0.468916550841284,
+        "seconds": 0.0012398663287361462
+      },
+      "gaussian_k3": {
+        "psnr_db": 23.81082218327776,
+        "ssim": 0.3925019194958399,
+        "seconds": 0.00010559987276792526
+      },
+      "gaussian_k5": {
+        "psnr_db": 25.306920137650092,
+        "ssim": 0.445980356213016,
+        "seconds": 0.00015163297454516092
+      },
+      "gaussian_k7": {
+        "psnr_db": 26.21256542251004,
+        "ssim": 0.4872130840966578,
+        "seconds": 0.0002042666698495547
+      }
+    },
+    "test_per_image": [
+      {
+        "file": "04210e47-ad95-4648-8f1e-dc183581157c___UF.GRC_BS_Lab Leaf 0320.jpg",
+        "method": "noisy",
+        "psnr_db": 16.361702088878435,
+        "ssim": 0.14491264292188874,
+        "seconds": 1.7993152141571045e-06
+      },
+      {
+        "file": "04210e47-ad95-4648-8f1e-dc183581157c___UF.GRC_BS_Lab Leaf 0320.jpg",
+        "method": "original_mean",
+        "psnr_db": 24.84673971017727,
+        "ssim": 0.4102376528791735,
+        "seconds": 0.000138099305331707
+      },
+      {
+        "file": "04210e47-ad95-4648-8f1e-dc183581157c___UF.GRC_BS_Lab Leaf 0320.jpg",
+        "method": "original_median",
+        "psnr_db": 25.859576262882417,
+        "ssim": 0.45493188953869995,
+        "seconds": 0.0003752000629901886
+      },
+      {
+        "file": "04210e47-ad95-4648-8f1e-dc183581157c___UF.GRC_BS_Lab Leaf 0320.jpg",
+        "method": "original_gaussian",
+        "psnr_db": 26.170465468757676,
+        "ssim": 0.490840155417981,
+        "seconds": 0.00011690054088830948
+      },
+      {
+        "file": "04210e47-ad95-4648-8f1e-dc183581157c___UF.GRC_BS_Lab Leaf 0320.jpg",
+        "method": "original_bilateral",
+        "psnr_db": 25.951738319726037,
+        "ssim": 0.46346034364166483,
+        "seconds": 0.0023749005049467087
+      },
+      {
+        "file": "04210e47-ad95-4648-8f1e-dc183581157c___UF.GRC_BS_Lab Leaf 0320.jpg",
+        "method": "original_hybrid",
+        "psnr_db": 26.784229634887744,
+        "ssim": 0.5274666497176186,
+        "seconds": 0.002211200073361397
+      },
+      {
+        "file": "04210e47-ad95-4648-8f1e-dc183581157c___UF.GRC_BS_Lab Leaf 0320.jpg",
+        "method": "nlm_h12",
+        "psnr_db": 16.361850384562185,
+        "ssim": 0.14491867124556984,
+        "seconds": 0.10695849917829037
+      },
+      {
+        "file": "04210e47-ad95-4648-8f1e-dc183581157c___UF.GRC_BS_Lab Leaf 0320.jpg",
+        "method": "nlm_h18",
+        "psnr_db": 16.786036663142575,
+        "ssim": 0.16075929871970962,
+        "seconds": 0.10833710059523582
+      },
+      {
+        "file": "04210e47-ad95-4648-8f1e-dc183581157c___UF.GRC_BS_Lab Leaf 0320.jpg",
+        "method": "nlm_h24",
+        "psnr_db": 22.094786653855877,
+        "ssim": 0.35553620686513027,
+        "seconds": 0.11348759941756725
+      },
+      {
+        "file": "04210e47-ad95-4648-8f1e-dc183581157c___UF.GRC_BS_Lab Leaf 0320.jpg",
+        "method": "nlm_h30",
+        "psnr_db": 27.461194658324253,
+        "ssim": 0.573203715450717,
+        "seconds": 0.10328860022127628
+      },
+      {
+        "file": "04210e47-ad95-4648-8f1e-dc183581157c___UF.GRC_BS_Lab Leaf 0320.jpg",
+        "method": "nlm_h36",
+        "psnr_db": 27.792040707201565,
+        "ssim": 0.6182660882408892,
+        "seconds": 0.13912579976022243
+      },
+      {
+        "file": "04210e47-ad95-4648-8f1e-dc183581157c___UF.GRC_BS_Lab Leaf 0320.jpg",
+        "method": "bilateral_c30",
+        "psnr_db": 19.362152236159655,
+        "ssim": 0.21520899803676982,
+        "seconds": 0.001451299525797367
+      },
+      {
+        "file": "04210e47-ad95-4648-8f1e-dc183581157c___UF.GRC_BS_Lab Leaf 0320.jpg",
+        "method": "bilateral_c45",
+        "psnr_db": 21.957458307029828,
+        "ssim": 0.29709960406519675,
+        "seconds": 0.0010396996513009071
+      },
+      {
+        "file": "04210e47-ad95-4648-8f1e-dc183581157c___UF.GRC_BS_Lab Leaf 0320.jpg",
+        "method": "bilateral_c60",
+        "psnr_db": 24.09133584834383,
+        "ssim": 0.3804146907141489,
+        "seconds": 0.0008920002728700638
+      },
+      {
+        "file": "04210e47-ad95-4648-8f1e-dc183581157c___UF.GRC_BS_Lab Leaf 0320.jpg",
+        "method": "bilateral_c90",
+        "psnr_db": 26.355212731371008,
+        "ssim": 0.4907934618095645,
+        "seconds": 0.0015515992417931557
+      },
+      {
+        "file": "04210e47-ad95-4648-8f1e-dc183581157c___UF.GRC_BS_Lab Leaf 0320.jpg",
+        "method": "gaussian_k3",
+        "psnr_db": 24.30568075026345,
+        "ssim": 0.39868775323585826,
+        "seconds": 0.0001349998638033867
+      },
+      {
+        "file": "04210e47-ad95-4648-8f1e-dc183581157c___UF.GRC_BS_Lab Leaf 0320.jpg",
+        "method": "gaussian_k5",
+        "psnr_db": 26.170465468757676,
+        "ssim": 0.490840155417981,
+        "seconds": 0.0001809997484087944
+      },
+      {
+        "file": "04210e47-ad95-4648-8f1e-dc183581157c___UF.GRC_BS_Lab Leaf 0320.jpg",
+        "method": "gaussian_k7",
+        "psnr_db": 27.348080484370747,
+        "ssim": 0.5650674275139761,
+        "seconds": 0.0001870999112725258
+      },
+      {
+        "file": "0443d006-9d75-4d46-9312-941f21e3791d___Crnl_L.Mold 9139.jpg",
+        "method": "noisy",
+        "psnr_db": 16.539994914028778,
+        "ssim": 0.16812414612088636,
+        "seconds": 1.0998919606208801e-06
+      },
+      {
+        "file": "0443d006-9d75-4d46-9312-941f21e3791d___Crnl_L.Mold 9139.jpg",
+        "method": "original_mean",
+        "psnr_db": 24.941575388687312,
+        "ssim": 0.4218157170929887,
+        "seconds": 0.00014640018343925476
+      },
+      {
+        "file": "0443d006-9d75-4d46-9312-941f21e3791d___Crnl_L.Mold 9139.jpg",
+        "method": "original_median",
+        "psnr_db": 26.040299621907685,
+        "ssim": 0.4732833995246711,
+        "seconds": 0.00026320014148950577
+      },
+      {
+        "file": "0443d006-9d75-4d46-9312-941f21e3791d___Crnl_L.Mold 9139.jpg",
+        "method": "original_gaussian",
+        "psnr_db": 26.239559050698624,
+        "ssim": 0.5012482109795359,
+        "seconds": 0.000138099305331707
+      },
+      {
+        "file": "0443d006-9d75-4d46-9312-941f21e3791d___Crnl_L.Mold 9139.jpg",
+        "method": "original_bilateral",
+        "psnr_db": 26.07226543295486,
+        "ssim": 0.4751793647696992,
+        "seconds": 0.0013185003772377968
+      },
+      {
+        "file": "0443d006-9d75-4d46-9312-941f21e3791d___Crnl_L.Mold 9139.jpg",
+        "method": "original_hybrid",
+        "psnr_db": 26.876509213863887,
+        "ssim": 0.5289668814674714,
+        "seconds": 0.0024015000090003014
+      },
+      {
+        "file": "0443d006-9d75-4d46-9312-941f21e3791d___Crnl_L.Mold 9139.jpg",
+        "method": "nlm_h12",
+        "psnr_db": 16.54106267894176,
+        "ssim": 0.16821389323575964,
+        "seconds": 0.16957980021834373
+      },
+      {
+        "file": "0443d006-9d75-4d46-9312-941f21e3791d___Crnl_L.Mold 9139.jpg",
+        "method": "nlm_h18",
+        "psnr_db": 16.948681578042283,
+        "ssim": 0.187371100225506,
+        "seconds": 0.11941160075366497
+      },
+      {
+        "file": "0443d006-9d75-4d46-9312-941f21e3791d___Crnl_L.Mold 9139.jpg",
+        "method": "nlm_h24",
+        "psnr_db": 22.92393054120931,
+        "ssim": 0.37425998227097335,
+        "seconds": 0.11794000025838614
+      },
+      {
+        "file": "0443d006-9d75-4d46-9312-941f21e3791d___Crnl_L.Mold 9139.jpg",
+        "method": "nlm_h30",
+        "psnr_db": 27.473334867422704,
+        "ssim": 0.5610862519552158,
+        "seconds": 0.13203079998493195
+      },
+      {
+        "file": "0443d006-9d75-4d46-9312-941f21e3791d___Crnl_L.Mold 9139.jpg",
+        "method": "nlm_h36",
+        "psnr_db": 27.633133702643864,
+        "ssim": 0.613796605252318,
+        "seconds": 0.14175019972026348
+      },
+      {
+        "file": "0443d006-9d75-4d46-9312-941f21e3791d___Crnl_L.Mold 9139.jpg",
+        "method": "bilateral_c30",
+        "psnr_db": 19.631047171726557,
+        "ssim": 0.24759226563220163,
+        "seconds": 0.0008527999743819237
+      },
+      {
+        "file": "0443d006-9d75-4d46-9312-941f21e3791d___Crnl_L.Mold 9139.jpg",
+        "method": "bilateral_c45",
+        "psnr_db": 22.244291166499664,
+        "ssim": 0.32913784230503723,
+        "seconds": 0.0009007994085550308
+      },
+      {
+        "file": "0443d006-9d75-4d46-9312-941f21e3791d___Crnl_L.Mold 9139.jpg",
+        "method": "bilateral_c60",
+        "psnr_db": 24.33766957425878,
+        "ssim": 0.4048897480736049,
+        "seconds": 0.0009105000644922256
+      },
+      {
+        "file": "0443d006-9d75-4d46-9312-941f21e3791d___Crnl_L.Mold 9139.jpg",
+        "method": "bilateral_c90",
+        "psnr_db": 26.47022953667542,
+        "ssim": 0.5028216306645908,
+        "seconds": 0.0012887995690107346
+      },
+      {
+        "file": "0443d006-9d75-4d46-9312-941f21e3791d___Crnl_L.Mold 9139.jpg",
+        "method": "gaussian_k3",
+        "psnr_db": 24.419581339750916,
+        "ssim": 0.41515577892252453,
+        "seconds": 0.00010470021516084671
+      },
+      {
+        "file": "0443d006-9d75-4d46-9312-941f21e3791d___Crnl_L.Mold 9139.jpg",
+        "method": "gaussian_k5",
+        "psnr_db": 26.239559050698624,
+        "ssim": 0.5012482109795359,
+        "seconds": 0.0001796996220946312
+      },
+      {
+        "file": "0443d006-9d75-4d46-9312-941f21e3791d___Crnl_L.Mold 9139.jpg",
+        "method": "gaussian_k7",
+        "psnr_db": 27.3527879647834,
+        "ssim": 0.5727841994535156,
+        "seconds": 0.0002845004200935364
+      },
+      {
+        "file": "09c0d78a-c9ca-4dc4-aa10-e25530890b20___GH_HL Leaf 424.1.jpg",
+        "method": "noisy",
+        "psnr_db": 16.485613447020235,
+        "ssim": 0.2557947962430256,
+        "seconds": 1.7993152141571045e-06
+      },
+      {
+        "file": "09c0d78a-c9ca-4dc4-aa10-e25530890b20___GH_HL Leaf 424.1.jpg",
+        "method": "original_mean",
+        "psnr_db": 22.503380864853014,
+        "ssim": 0.2707532430220823,
+        "seconds": 0.0001379000023007393
+      },
+      {
+        "file": "09c0d78a-c9ca-4dc4-aa10-e25530890b20___GH_HL Leaf 424.1.jpg",
+        "method": "original_median",
+        "psnr_db": 23.087865397079156,
+        "ssim": 0.24691877360953543,
+        "seconds": 0.0002782996743917465
+      },
+      {
+        "file": "09c0d78a-c9ca-4dc4-aa10-e25530890b20___GH_HL Leaf 424.1.jpg",
+        "method": "original_gaussian",
+        "psnr_db": 23.510735893493973,
+        "ssim": 0.3458527022415311,
+        "seconds": 0.00012349989265203476
+      },
+      {
+        "file": "09c0d78a-c9ca-4dc4-aa10-e25530890b20___GH_HL Leaf 424.1.jpg",
+        "method": "original_bilateral",
+        "psnr_db": 24.14349407895921,
+        "ssim": 0.43536205084826857,
+        "seconds": 0.0013542994856834412
+      },
+      {
+        "file": "09c0d78a-c9ca-4dc4-aa10-e25530890b20___GH_HL Leaf 424.1.jpg",
+        "method": "original_hybrid",
+        "psnr_db": 23.552199613842365,
+        "ssim": 0.2882089141509413,
+        "seconds": 0.002400999888777733
+      },
+      {
+        "file": "09c0d78a-c9ca-4dc4-aa10-e25530890b20___GH_HL Leaf 424.1.jpg",
+        "method": "nlm_h12",
+        "psnr_db": 16.485613447020235,
+        "ssim": 0.2557947962430256,
+        "seconds": 0.13228920008987188
+      },
+      {
+        "file": "09c0d78a-c9ca-4dc4-aa10-e25530890b20___GH_HL Leaf 424.1.jpg",
+        "method": "nlm_h18",
+        "psnr_db": 16.682275699171047,
+        "ssim": 0.2614107617529838,
+        "seconds": 0.16984800063073635
+      },
+      {
+        "file": "09c0d78a-c9ca-4dc4-aa10-e25530890b20___GH_HL Leaf 424.1.jpg",
+        "method": "nlm_h24",
+        "psnr_db": 21.63315002798739,
+        "ssim": 0.40235145897681623,
+        "seconds": 0.15075569972395897
+      },
+      {
+        "file": "09c0d78a-c9ca-4dc4-aa10-e25530890b20___GH_HL Leaf 424.1.jpg",
+        "method": "nlm_h30",
+        "psnr_db": 24.778278938902595,
+        "ssim": 0.41308076897248486,
+        "seconds": 0.1480100993067026
+      },
+      {
+        "file": "09c0d78a-c9ca-4dc4-aa10-e25530890b20___GH_HL Leaf 424.1.jpg",
+        "method": "nlm_h36",
+        "psnr_db": 24.676623242055552,
+        "ssim": 0.3538531365617619,
+        "seconds": 0.11538480035960674
+      },
+      {
+        "file": "09c0d78a-c9ca-4dc4-aa10-e25530890b20___GH_HL Leaf 424.1.jpg",
+        "method": "bilateral_c30",
+        "psnr_db": 19.298275458141745,
+        "ssim": 0.3313934180255123,
+        "seconds": 0.001086999662220478
+      },
+      {
+        "file": "09c0d78a-c9ca-4dc4-aa10-e25530890b20___GH_HL Leaf 424.1.jpg",
+        "method": "bilateral_c45",
+        "psnr_db": 21.54194480309586,
+        "ssim": 0.3919567205876579,
+        "seconds": 0.0014292998239398003
+      },
+      {
+        "file": "09c0d78a-c9ca-4dc4-aa10-e25530890b20___GH_HL Leaf 424.1.jpg",
+        "method": "bilateral_c60",
+        "psnr_db": 23.064141886129704,
+        "ssim": 0.42424802796213185,
+        "seconds": 0.0008872002363204956
+      },
+      {
+        "file": "09c0d78a-c9ca-4dc4-aa10-e25530890b20___GH_HL Leaf 424.1.jpg",
+        "method": "bilateral_c90",
+        "psnr_db": 24.11525300951204,
+        "ssim": 0.4131345600496966,
+        "seconds": 0.0008792001754045486
+      },
+      {
+        "file": "09c0d78a-c9ca-4dc4-aa10-e25530890b20___GH_HL Leaf 424.1.jpg",
+        "method": "gaussian_k3",
+        "psnr_db": 22.707204459818907,
+        "ssim": 0.3636622263291369,
+        "seconds": 7.709953933954239e-05
+      },
+      {
+        "file": "09c0d78a-c9ca-4dc4-aa10-e25530890b20___GH_HL Leaf 424.1.jpg",
+        "method": "gaussian_k5",
+        "psnr_db": 23.510735893493973,
+        "ssim": 0.3458527022415311,
+        "seconds": 9.419955313205719e-05
+      },
+      {
+        "file": "09c0d78a-c9ca-4dc4-aa10-e25530890b20___GH_HL Leaf 424.1.jpg",
+        "method": "gaussian_k7",
+        "psnr_db": 23.93682781837597,
+        "ssim": 0.3237876253224818,
+        "seconds": 0.00014119967818260193
+      }
+    ]
+  },
+  "RS": {
+    "size": [
+      256,
+      256
+    ],
+    "seed": 42,
+    "unique_images": 15,
+    "duplicates_removed": [],
+    "splits": {
+      "test": [
+        "15.png",
+        "2.png",
+        "4.png"
+      ],
+      "validation": [
+        "12.png",
+        "1.png"
+      ],
+      "train": [
+        "6.png",
+        "9.png",
+        "5.png",
+        "14.png",
+        "11.png",
+        "13.png",
+        "7.png",
+        "10.png",
+        "8.png",
+        "3.png"
+      ]
+    },
+    "validation_psnr": {
+      "original_mean": 27.097196133918782,
+      "original_median": 26.334779897565852,
+      "original_gaussian": 27.705555428543043,
+      "original_bilateral": 27.176033279488813,
+      "original_hybrid": 27.387787947846398,
+      "nlm_h12": 18.205673927332676,
+      "nlm_h18": 21.00101735374214,
+      "nlm_h24": 26.894735028614207,
+      "nlm_h30": 26.74754530397486,
+      "nlm_h36": 26.255602931222455,
+      "bilateral_c30": 22.245387769930197,
+      "bilateral_c45": 24.909352586154572,
+      "bilateral_c60": 26.478715957869206,
+      "bilateral_c90": 27.433182038794612,
+      "gaussian_k3": 25.792672361570915,
+      "gaussian_k5": 27.18320497725804,
+      "gaussian_k7": 27.705555428543043
+    },
+    "selected_method": "original_gaussian",
+    "nlm_validation_selected": "nlm_h24",
+    "test_summary": {
+      "noisy": {
+        "psnr_db": 18.302634128982238,
+        "ssim": 0.36909111120336674,
+        "seconds": 2.2336219747861228e-06
+      },
+      "original_mean": {
+        "psnr_db": 24.352115533422065,
+        "ssim": 0.5773584771248707,
+        "seconds": 0.000197666697204113
+      },
+      "original_median": {
+        "psnr_db": 24.010022625341776,
+        "ssim": 0.5494617431987124,
+        "seconds": 0.0003343333179752032
+      },
+      "original_gaussian": {
+        "psnr_db": 25.02215795799445,
+        "ssim": 0.6359472015288876,
+        "seconds": 0.00020919988552729288
+      },
+      "original_bilateral": {
+        "psnr_db": 25.220885834561603,
+        "ssim": 0.6363614297023626,
+        "seconds": 0.0009831668188174565
+      },
+      "original_hybrid": {
+        "psnr_db": 24.346148935931538,
+        "ssim": 0.5725063629568481,
+        "seconds": 0.0012303333108623822
+      },
+      "nlm_h12": {
+        "psnr_db": 18.305822053969592,
+        "ssim": 0.3692264199056272,
+        "seconds": 0.1315297670662403
+      },
+      "nlm_h18": {
+        "psnr_db": 20.099224222497796,
+        "ssim": 0.4463513850003662,
+        "seconds": 0.12350869985918204
+      },
+      "nlm_h24": {
+        "psnr_db": 24.69928267032718,
+        "ssim": 0.6117467467117649,
+        "seconds": 0.12682943294445673
+      },
+      "nlm_h30": {
+        "psnr_db": 24.40437994523769,
+        "ssim": 0.5482154432364361,
+        "seconds": 0.14442406687885523
+      },
+      "nlm_h36": {
+        "psnr_db": 23.593636977516777,
+        "ssim": 0.48720610413178145,
+        "seconds": 0.1405070669328173
+      },
+      "bilateral_c30": {
+        "psnr_db": 21.89559414700012,
+        "ssim": 0.4996155013001488,
+        "seconds": 0.0011197328567504883
+      },
+      "bilateral_c45": {
+        "psnr_db": 24.03083581288813,
+        "ssim": 0.5860719951007,
+        "seconds": 0.0010679662227630615
+      },
+      "bilateral_c60": {
+        "psnr_db": 25.00277136479801,
+        "ssim": 0.6275243975929427,
+        "seconds": 0.0012637997666994731
+      },
+      "bilateral_c90": {
+        "psnr_db": 25.15419823233529,
+        "ssim": 0.6311289860282919,
+        "seconds": 0.001121299962202708
+      },
+      "gaussian_k3": {
+        "psnr_db": 25.039576609680058,
+        "ssim": 0.6484978045293018,
+        "seconds": 0.00011746647457281749
+      },
+      "gaussian_k5": {
+        "psnr_db": 25.443553997534224,
+        "ssim": 0.6655539192037744,
+        "seconds": 0.00015620018045107523
+      },
+      "gaussian_k7": {
+        "psnr_db": 25.02215795799445,
+        "ssim": 0.6359472015288876,
+        "seconds": 0.00021226673076550165
+      }
+    },
+    "test_per_image": [
+      {
+        "file": "15.png",
+        "method": "noisy",
+        "psnr_db": 18.388747967864585,
+        "ssim": 0.40727557647637497,
+        "seconds": 1.5003606677055359e-06
+      },
+      {
+        "file": "15.png",
+        "method": "original_mean",
+        "psnr_db": 23.30637253475695,
+        "ssim": 0.5897081728052066,
+        "seconds": 0.00015960074961185455
+      },
+      {
+        "file": "15.png",
+        "method": "original_median",
+        "psnr_db": 23.1481674424448,
+        "ssim": 0.5660902476922094,
+        "seconds": 0.000443900004029274
+      },
+      {
+        "file": "15.png",
+        "method": "original_gaussian",
+        "psnr_db": 24.00880169917881,
+        "ssim": 0.6453306785395214,
+        "seconds": 0.00026899948716163635
+      },
+      {
+        "file": "15.png",
+        "method": "original_bilateral",
+        "psnr_db": 24.48227385413892,
+        "ssim": 0.6509011382588547,
+        "seconds": 0.0009058006107807159
+      },
+      {
+        "file": "15.png",
+        "method": "original_hybrid",
+        "psnr_db": 23.37827239373819,
+        "ssim": 0.5958689177520765,
+        "seconds": 0.001332099549472332
+      },
+      {
+        "file": "15.png",
+        "method": "nlm_h12",
+        "psnr_db": 18.394411906174092,
+        "ssim": 0.4075457176159066,
+        "seconds": 0.14071010053157806
+      },
+      {
+        "file": "15.png",
+        "method": "nlm_h18",
+        "psnr_db": 20.072399364030517,
+        "ssim": 0.4850762614345346,
+        "seconds": 0.1260385997593403
+      },
+      {
+        "file": "15.png",
+        "method": "nlm_h24",
+        "psnr_db": 24.102408758261255,
+        "ssim": 0.6591526337661454,
+        "seconds": 0.1115873996168375
+      },
+      {
+        "file": "15.png",
+        "method": "nlm_h30",
+        "psnr_db": 23.871138568654988,
+        "ssim": 0.6104812318116046,
+        "seconds": 0.14758900087326765
+      },
+      {
+        "file": "15.png",
+        "method": "nlm_h36",
+        "psnr_db": 22.835804423393355,
+        "ssim": 0.543605331654365,
+        "seconds": 0.13744670059531927
+      },
+      {
+        "file": "15.png",
+        "method": "bilateral_c30",
+        "psnr_db": 21.766507782169988,
+        "ssim": 0.5256089704671716,
+        "seconds": 0.0008868994191288948
+      },
+      {
+        "file": "15.png",
+        "method": "bilateral_c45",
+        "psnr_db": 23.67507368843292,
+        "ssim": 0.6041601583368196,
+        "seconds": 0.0009116996079683304
+      },
+      {
+        "file": "15.png",
+        "method": "bilateral_c60",
+        "psnr_db": 24.425695075050918,
+        "ssim": 0.6425131083175847,
+        "seconds": 0.0008229995146393776
+      },
+      {
+        "file": "15.png",
+        "method": "bilateral_c90",
+        "psnr_db": 24.308840190401817,
+        "ssim": 0.6455029331424541,
+        "seconds": 0.0009199995547533035
+      },
+      {
+        "file": "15.png",
+        "method": "gaussian_k3",
+        "psnr_db": 24.728547132932196,
+        "ssim": 0.6605121156238801,
+        "seconds": 0.00012279953807592392
+      },
+      {
+        "file": "15.png",
+        "method": "gaussian_k5",
+        "psnr_db": 24.738784746421704,
+        "ssim": 0.6741885234949436,
+        "seconds": 0.0001191999763250351
+      },
+      {
+        "file": "15.png",
+        "method": "gaussian_k7",
+        "psnr_db": 24.00880169917881,
+        "ssim": 0.6453306785395214,
+        "seconds": 0.00015909969806671143
+      },
+      {
+        "file": "2.png",
+        "method": "noisy",
+        "psnr_db": 18.366698700988266,
+        "ssim": 0.3356392525725056,
+        "seconds": 1.80024653673172e-06
+      },
+      {
+        "file": "2.png",
+        "method": "original_mean",
+        "psnr_db": 25.1653925690156,
+        "ssim": 0.5816186566270618,
+        "seconds": 0.00017459969967603683
+      },
+      {
+        "file": "2.png",
+        "method": "original_median",
+        "psnr_db": 24.696767559820945,
+        "ssim": 0.5491471365265927,
+        "seconds": 0.00028460007160902023
+      },
+      {
+        "file": "2.png",
+        "method": "original_gaussian",
+        "psnr_db": 25.849234528316245,
+        "ssim": 0.6417956404026885,
+        "seconds": 0.00016460008919239044
+      },
+      {
+        "file": "2.png",
+        "method": "original_bilateral",
+        "psnr_db": 25.84262745108452,
+        "ssim": 0.6330792560959487,
+        "seconds": 0.0011131996288895607
+      },
+      {
+        "file": "2.png",
+        "method": "original_hybrid",
+        "psnr_db": 25.168870681887313,
+        "ssim": 0.5795142847246388,
+        "seconds": 0.0010839998722076416
+      },
+      {
+        "file": "2.png",
+        "method": "nlm_h12",
+        "psnr_db": 18.37023648881612,
+        "ssim": 0.33575084918327136,
+        "seconds": 0.13500700052827597
+      },
+      {
+        "file": "2.png",
+        "method": "nlm_h18",
+        "psnr_db": 20.552815695827245,
+        "ssim": 0.4322660657417103,
+        "seconds": 0.11154519952833652
+      },
+      {
+        "file": "2.png",
+        "method": "nlm_h24",
+        "psnr_db": 25.228344227494162,
+        "ssim": 0.5978064288477835,
+        "seconds": 0.14251239970326424
+      },
+      {
+        "file": "2.png",
+        "method": "nlm_h30",
+        "psnr_db": 24.891152288622308,
+        "ssim": 0.5343663248068923,
+        "seconds": 0.15279689989984035
+      },
+      {
+        "file": "2.png",
+        "method": "nlm_h36",
+        "psnr_db": 24.192784059366183,
+        "ssim": 0.4805118727746287,
+        "seconds": 0.13231160026043653
+      },
+      {
+        "file": "2.png",
+        "method": "bilateral_c30",
+        "psnr_db": 22.160796034778887,
+        "ssim": 0.47696076401395887,
+        "seconds": 0.0016305996105074883
+      },
+      {
+        "file": "2.png",
+        "method": "bilateral_c45",
+        "psnr_db": 24.436442887354637,
+        "ssim": 0.5727796713938479,
+        "seconds": 0.0013930993154644966
+      },
+      {
+        "file": "2.png",
+        "method": "bilateral_c60",
+        "psnr_db": 25.53024156548752,
+        "ssim": 0.6205718069772532,
+        "seconds": 0.0014685001224279404
+      },
+      {
+        "file": "2.png",
+        "method": "bilateral_c90",
+        "psnr_db": 25.84381397169505,
+        "ssim": 0.6304152792656524,
+        "seconds": 0.0008709998801350594
+      },
+      {
+        "file": "2.png",
+        "method": "gaussian_k3",
+        "psnr_db": 25.395300294733826,
+        "ssim": 0.6363005135782852,
+        "seconds": 9.830016642808914e-05
+      },
+      {
+        "file": "2.png",
+        "method": "gaussian_k5",
+        "psnr_db": 26.06807042750623,
+        "ssim": 0.6629796581087883,
+        "seconds": 0.00017159990966320038
+      },
+      {
+        "file": "2.png",
+        "method": "gaussian_k7",
+        "psnr_db": 25.849234528316245,
+        "ssim": 0.6417956404026885,
+        "seconds": 0.00028510019183158875
+      },
+      {
+        "file": "4.png",
+        "method": "noisy",
+        "psnr_db": 18.15245571809386,
+        "ssim": 0.3643585045612197,
+        "seconds": 3.400258719921112e-06
+      },
+      {
+        "file": "4.png",
+        "method": "original_mean",
+        "psnr_db": 24.584581496493637,
+        "ssim": 0.5607486019423439,
+        "seconds": 0.00025879964232444763
+      },
+      {
+        "file": "4.png",
+        "method": "original_median",
+        "psnr_db": 24.185132873759592,
+        "ssim": 0.5331478453773352,
+        "seconds": 0.00027449987828731537
+      },
+      {
+        "file": "4.png",
+        "method": "original_gaussian",
+        "psnr_db": 25.208437646488303,
+        "ssim": 0.6207152856444528,
+        "seconds": 0.00019400008022785187
+      },
+      {
+        "file": "4.png",
+        "method": "original_bilateral",
+        "psnr_db": 25.337756198461378,
+        "ssim": 0.6251038947522846,
+        "seconds": 0.000930500216782093
+      },
+      {
+        "file": "4.png",
+        "method": "original_hybrid",
+        "psnr_db": 24.49130373216912,
+        "ssim": 0.5421358863938288,
+        "seconds": 0.0012749005109071732
+      },
+      {
+        "file": "4.png",
+        "method": "nlm_h12",
+        "psnr_db": 18.152817766918567,
+        "ssim": 0.3643826929177037,
+        "seconds": 0.1188722001388669
+      },
+      {
+        "file": "4.png",
+        "method": "nlm_h18",
+        "psnr_db": 19.67245760763562,
+        "ssim": 0.4217118278248536,
+        "seconds": 0.1329423002898693
+      },
+      {
+        "file": "4.png",
+        "method": "nlm_h24",
+        "psnr_db": 24.76709502522612,
+        "ssim": 0.5782811775213659,
+        "seconds": 0.12638849951326847
+      },
+      {
+        "file": "4.png",
+        "method": "nlm_h30",
+        "psnr_db": 24.450848978435765,
+        "ssim": 0.49979877309081133,
+        "seconds": 0.13288629986345768
+      },
+      {
+        "file": "4.png",
+        "method": "nlm_h36",
+        "psnr_db": 23.75232244979079,
+        "ssim": 0.43750110796635067,
+        "seconds": 0.1517628999426961
+      },
+      {
+        "file": "4.png",
+        "method": "bilateral_c30",
+        "psnr_db": 21.759478624051475,
+        "ssim": 0.49627676941931603,
+        "seconds": 0.0008416995406150818
+      },
+      {
+        "file": "4.png",
+        "method": "bilateral_c45",
+        "psnr_db": 23.980990862876837,
+        "ssim": 0.5812761555714323,
+        "seconds": 0.0008990997448563576
+      },
+      {
+        "file": "4.png",
+        "method": "bilateral_c60",
+        "psnr_db": 25.052377453855602,
+        "ssim": 0.6194882774839902,
+        "seconds": 0.0014998996630311012
+      },
+      {
+        "file": "4.png",
+        "method": "bilateral_c90",
+        "psnr_db": 25.309940534909007,
+        "ssim": 0.6174687456767693,
+        "seconds": 0.001572900451719761
+      },
+      {
+        "file": "4.png",
+        "method": "gaussian_k3",
+        "psnr_db": 24.994882401374156,
+        "ssim": 0.6486807843857401,
+        "seconds": 0.0001312997192144394
+      },
+      {
+        "file": "4.png",
+        "method": "gaussian_k5",
+        "psnr_db": 25.52380681867475,
+        "ssim": 0.6594935760075912,
+        "seconds": 0.00017780065536499023
+      },
+      {
+        "file": "4.png",
+        "method": "gaussian_k7",
+        "psnr_db": 25.208437646488303,
+        "ssim": 0.6207152856444528,
+        "seconds": 0.0001926003023982048
+      }
+    ]
+  },
+  "environment": {
+    "opencv": "5.1.0",
+    "numpy": "2.5.5"
+  }
+}
