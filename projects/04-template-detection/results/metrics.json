@@ -1,0 +1,168 @@
+{
+  "image_size": [
+    2560,
+    1600
+  ],
+  "threshold": 0.55,
+  "angles": [
+    0,
+    45,
+    90,
+    135,
+    180,
+    225,
+    270,
+    315
+  ],
+  "scales": [
+    1.0,
+    1.5
+  ],
+  "max_peaks_per_transform": 20,
+  "opencv_version": "5.1.0",
+  "numpy_version": "2.5.5",
+  "timing_scope": "search only, excluding decode and output writing; one run per algorithm",
+  "original": {
+    "seconds": 4.1062973998487,
+    "count": 5,
+    "boxes": [
+      [
+        897,
+        923,
+        977,
+        1012
+      ],
+      [
+        2113,
+        659,
+        2233,
+        792
+      ],
+      [
+        379,
+        618,
+        459,
+        707
+      ],
+      [
+        184,
+        597,
+        264,
+        686
+      ],
+      [
+        1542,
+        551,
+        1622,
+        640
+      ]
+    ]
+  },
+  "full_resolution": {
+    "seconds": 8.687151900492609,
+    "count": 5,
+    "detections": [
+      {
+        "x": 184,
+        "y": 595,
+        "width": 80,
+        "height": 89,
+        "score": 0.9999998211860657,
+        "angle": 180,
+        "scale": 1.0
+      },
+      {
+        "x": 374,
+        "y": 621,
+        "width": 89,
+        "height": 80,
+        "score": 0.9999998211860657,
+        "angle": 270,
+        "scale": 1.0
+      },
+      {
+        "x": 1541,
+        "y": 550,
+        "width": 80,
+        "height": 89,
+        "score": 0.9999977946281433,
+        "angle": 0,
+        "scale": 1.0
+      },
+      {
+        "x": 2094,
+        "y": 635,
+        "width": 120,
+        "height": 134,
+        "score": 0.9646344780921936,
+        "angle": 0,
+        "scale": 1.5
+      },
+      {
+        "x": 877,
+        "y": 907,
+        "width": 120,
+        "height": 120,
+        "score": 0.9285617470741272,
+        "angle": 45,
+        "scale": 1.0
+      }
+    ]
+  },
+  "coarse_to_fine": {
+    "seconds": 2.508113999851048,
+    "count": 5,
+    "detections": [
+      {
+        "x": 184,
+        "y": 595,
+        "width": 80,
+        "height": 89,
+        "score": 0.9999998807907104,
+        "angle": 180,
+        "scale": 1.0
+      },
+      {
+        "x": 374,
+        "y": 621,
+        "width": 89,
+        "height": 80,
+        "score": 0.9999998211860657,
+        "angle": 270,
+        "scale": 1.0
+      },
+      {
+        "x": 1541,
+        "y": 550,
+        "width": 80,
+        "height": 89,
+        "score": 0.9999979138374329,
+        "angle": 0,
+        "scale": 1.0
+      },
+      {
+        "x": 2094,
+        "y": 635,
+        "width": 120,
+        "height": 134,
+        "score": 0.9646338820457458,
+        "angle": 0,
+        "scale": 1.5
+      },
+      {
+        "x": 877,
+        "y": 907,
+        "width": 120,
+        "height": 120,
+        "score": 0.9285624623298645,
+        "angle": 45,
+        "scale": 1.0
+      }
+    ]
+  },
+  "agreement": {
+    "identical_boxes": 5,
+    "full_only": 0,
+    "fast_only": 0
+  }
+}
